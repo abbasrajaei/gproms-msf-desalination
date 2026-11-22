@@ -1,15 +1,15 @@
 # Modelling and Simulation of Multi-Stage Flash Desalination Using gPROMS
 
 **Abbas Rajaei** · MSc Advanced Chemical Engineering · University of Bradford · **January 2024**  
-**Coursework:** Desalination Technology (CPE7004-B), Individual Coursework 2
+**Coursework:** Desalination Technology (CPE7004-B), Individual Coursework 
 
 **[Read the complete submitted coursework report (PDF)](report/MSF_Desalination_gPROMS_Coursework.pdf)**
 
 ## Overview
 
-This coursework investigated the modelling and operating behaviour of a **once-through multi-stage flash (OT-MSF) desalination process** using gPROMS. The main work involved steady-state mass and energy balances, analysis of stage number and heat-transfer area, assessment of annualised costs, and dynamic simulation of temperature disturbances. A separate task compared reverse-osmosis model predictions with experimental laboratory results.
+In this coursework, I investigated the modelling and operating behaviour of a **once-through multi-stage flash (OT-MSF) desalination process** using gPROMS. The main work involved steady-state mass and energy balances, analysis of stage number and heat-transfer area, assessment of annualised costs, and dynamic simulation of temperature disturbances. A separate task compared reverse-osmosis model predictions with experimental laboratory results.
 
-The report contains the calculation methods, simulation results, model assumptions and references. This repository presents the submitted PDF and selected figures; the original executable gPROMS model files are **not available here**.
+The report contains the calculation methods, simulation results, model assumptions and also references. This repository presents the submitted PDF and selected figures; the original executable gPROMS model files are **not available here**.
 
 ## 1. Steady-state MSF model
 
@@ -19,7 +19,7 @@ The gPROMS model was used to analyse the influence of **stage count (N = 1–6)*
 
 ![Simulation result: performance ratio increases with number of stages](assets/performance-ratio-vs-stages.png)
 
-*Figure 4 of the submitted report (page 8): relationship between stage count and performance ratio.*
+*Figure 4: relationship between stage count and performance ratio.*
 
 | Number of stages | Performance ratio | Steam consumption (kg/s) | Total heat-transfer area (m²) | Total annualised cost (reported units) |
 |---:|---:|---:|---:|---:|
@@ -30,7 +30,7 @@ The gPROMS model was used to analyse the influence of **stage count (N = 1–6)*
 | 5 | 1.824 | 0.657 | 214.11 | 4.26 × 10⁶ |
 | 6 | 2.620 | 0.456 | 253.38 | 4.76 × 10⁶ |
 
-*Values reproduced from Table 2 of the coursework (page 11). The report does not clearly identify a currency for the cost values, so none is assigned here.*
+Table 2 of the coursework.
 
 ## 2. Stage-number assessment and engineering trade-off
 
@@ -38,7 +38,7 @@ The simulation indicated that greater stage count improved heat recovery and red
 
 ![Simulated total heat-transfer area versus number of stages](assets/heat-transfer-area-vs-stages.png)
 
-*Figure 8 of the report (page 11): total surface area as a function of stage count.*
+*Figure 8 of the report: total surface area as a function of stage count.*
 
 On this performance-versus-area basis, the report selected **five stages**. This was **not** the minimum-TAC choice: the reported annualised cost increased from 3.60 × 10⁶ at four stages to 4.26 × 10⁶ at five stages. The conclusion therefore depends on the selected design objective and assumptions rather than establishing a universal optimum.
 
@@ -51,9 +51,9 @@ Dynamic gPROMS simulations were used to investigate the response of a one-stage 
 
 ![Dynamic response of brine flow to seawater temperature changes](assets/seawater-temperature-dynamic-response.png)
 
-*Figure 12 of the coursework (page 17): simulated brine-flow response to changes in seawater temperature.*
+*Figure 12 of the coursework: simulated brine-flow response to changes in seawater temperature.*
 
-The report also discusses why fouling and non-condensable gases reduce heat-transfer performance in MSF equipment, and reviews published comparisons of control strategies such as PID and Generic Model Control. **These literature comparisons are not presented as controllers developed or implemented in this coursework.**
+Here I also discusses why fouling and non-condensable gases reduce heat-transfer performance in MSF equipment, and reviews published comparisons of control strategies such as PID and Generic Model Control.
 
 ## 4. Additional reverse-osmosis modelling task
 
@@ -75,5 +75,5 @@ gproms-msf-desalination/
     └── seawater-temperature-dynamic-response.png
 ```
 
-**Document note:** This is an academic coursework submission, not a journal publication or a fully reproducible software repository. The public-facing PDF retains the submitted technical content but has the university student number removed from its cover page for privacy. The report includes the original coursework analysis and clearly cited literature figures.
+**Document note:** This is an academic coursework submission, not a journal publication or a fully reproducible software repository.
 
