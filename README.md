@@ -9,7 +9,7 @@
 
 In this coursework, I investigated the modelling and operating behaviour of a **once-through multi-stage flash (OT-MSF) desalination process** using gPROMS. The main work involved steady-state mass and energy balances, analysis of stage number and heat-transfer area, assessment of annualised costs, and dynamic simulation of temperature disturbances. A separate task compared reverse-osmosis model predictions with experimental laboratory results.
 
-The report contains the calculation methods, simulation results, model assumptions and also references. This repository presents the submitted PDF and selected figures; the original executable gPROMS model files are **not available here**.
+The report contains the calculation methods, simulation results, model assumptions and also references. 
 
 ## 1. Steady-state MSF model
 
